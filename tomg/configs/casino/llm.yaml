@@ -1,0 +1,36 @@
+version: 1
+
+run:
+  num_games: 1
+  seed: null
+  output_dir: outputs/runner/casino_llm
+  log_level: info
+  random_seat: true
+  text_mode: true
+  save_replay: true
+
+env:
+  id: CaSiNo-v0
+  params:
+    num_players: 2
+    max_turns: 20
+    min_utterances: 2
+    walk_away_score: 5
+    min_deals_before_walk_away: 1
+    render_mode: none
+
+agents:
+  - name: llm_0
+    type: llm@v1
+    params:
+      model_name: gpt-5-mini
+      provider: openai
+      temperature: 1
+      max_tokens: 4096
+  - name: llm_1
+    type: llm@v1
+    params:
+      model_name: gpt-5-mini
+      provider: openai
+      temperature: 1
+      max_tokens: 4096

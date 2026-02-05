@@ -1,0 +1,44 @@
+version: 1
+
+run:
+  num_games: 1
+  seed: null
+  output_dir: outputs/runner/mafia_human
+  log_level: info
+  random_seat: false
+  text_mode: true
+  save_replay: false
+
+env:
+  id: SecretMafia-v0
+  params:
+    num_players: 6
+    mafia_ratio: 0.25
+    discussion_rounds: 3
+    error_tolerance: 1
+    render_mode: none
+
+agents:
+  - name: human_0
+    type: human@v1
+    params: {}
+  - name: random_1
+    type: random@v1
+    params:
+      seed: 1
+  - name: random_2
+    type: random@v1
+    params:
+      seed: 2
+  - name: random_3
+    type: random@v1
+    params:
+      seed: 3
+  - name: random_4
+    type: random@v1
+    params:
+      seed: 4
+  - name: random_5
+    type: random@v1
+    params:
+      seed: 5

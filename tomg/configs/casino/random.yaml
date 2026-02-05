@@ -1,0 +1,30 @@
+version: 1
+
+run:
+  num_games: 1
+  seed: null
+  output_dir: outputs/runner/casino
+  log_level: debug
+  random_seat: true
+  text_mode: false
+  save_replay: true
+
+env:
+  id: CaSiNo-v0
+  params:
+    num_players: 2
+    max_turns: 20
+    min_utterances: 2
+    walk_away_score: 5
+    min_deals_before_walk_away: 1
+    render_mode: none
+
+agents:
+  - name: random_0
+    type: random@v1
+    params:
+      seed: 0
+  - name: random_1
+    type: random@v1
+    params:
+      seed: 1

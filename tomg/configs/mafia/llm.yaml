@@ -1,0 +1,63 @@
+version: 1
+
+run:
+  num_games: 1
+  seed: null
+  output_dir: outputs/runner/mafia_llm
+  log_level: info
+  random_seat: true
+  text_mode: true
+  save_replay: true
+
+env:
+  id: SecretMafia-v0
+  params:
+    num_players: 6
+    mafia_ratio: 0.25
+    discussion_rounds: 3
+    error_tolerance: 1
+    render_mode: none
+
+agents:
+  - name: llm_0
+    type: llm@v1
+    params:
+      model_name: gpt-5-mini
+      provider: openai
+      temperature: 1
+      max_tokens: 4096
+  - name: llm_1
+    type: llm@v1
+    params:
+      model_name: gpt-5-mini
+      provider: openai
+      temperature: 1
+      max_tokens: 4096
+  - name: llm_2
+    type: llm@v1
+    params:
+      model_name: gpt-5-mini
+      provider: openai
+      temperature: 1
+      max_tokens: 4096
+  - name: llm_3
+    type: llm@v1
+    params:
+      model_name: gpt-5-mini
+      provider: openai
+      temperature: 1
+      max_tokens: 4096
+  - name: llm_4
+    type: llm@v1
+    params:
+      model_name: gpt-5-mini
+      provider: openai
+      temperature: 1
+      max_tokens: 4096
+  - name: llm_5
+    type: llm@v1
+    params:
+      model_name: gpt-5-mini
+      provider: openai
+      temperature: 1
+      max_tokens: 4096
